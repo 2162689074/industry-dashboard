@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业数据大屏"
+  short_description: "直接读取行业数据，按数据结构生成可离线打开的全屏 HTML 大屏"
+  default_prompt: "使用 $industry-dashboard，直接读取我提供的数据，按实际业务和字段设计一张行业大屏，并交付离线 HTML。"
